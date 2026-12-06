@@ -1,0 +1,16 @@
+:root {
+  --vitae-shivering-green: #2dd47a;
+  --vitae-black-metal: #060807;
+  --vitae-bakery-box: #f1f7f3;
+  --vitae-green: #2dd47a;
+  --vitae-ink: #060807;
+  --vitae-paper: #f1f7f3;
+  --vitae-green-80: #57dd95;
+  --vitae-green-60: #81e6af;
+  --vitae-green-40: #abeec9;
+  --vitae-green-20: #d5f7e3;
+  --vitae-ink-soft: #0b0f0d;
+  --vitae-line: rgba(241, 247, 243, 0.14);
+  --vitae-font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --vitae-mono: ui-monospace, "SF Mono", "Roboto Mono", Menlo, monospace;
+}

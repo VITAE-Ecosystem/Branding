@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Lockup VITAE">
+  <title>Lockup VITAE</title>
+  <rect width="1200" height="400" fill="#060807"/>
+  <rect width="400" height="400" fill="#2DD47A"/>
+  <path transform="translate(200 200) scale(0.62) translate(-256 -256)" fill="#060807" d="M202 436.8l108-230 82.7 176.1 50.6-23.8-133.3-283.9-108 230-82.7-176.1-50.6 23.8z"/>
+  <path fill="#2DD47A" d="M485.9 115 L514.9 115 L567.3 226.6 L619.7 115 L648.7 115 L567.3 288.4Z"/>
+  <path fill="#F1F7F3" d="M670.8 115 L698 115 L698 285 L670.8 285Z"/>
+  <path fill="#F1F7F3" d="M726.9 115 L854.4 115 L854.4 138.8 L804.2 138.8 L804.2 285 L777 285 L777 138.8 L726.9 138.8Z"/>
+  <path fill="#2DD47A" d="M825.5 285 L854.5 285 L906.9 173.4 L959.3 285 L988.3 285 L906.9 111.6Z"/>
+  <path fill="#F1F7F3" d="M1013.8 115 L1114.1 115 L1114.1 138.8 L1041 138.8 L1041 188.1 L1098.8 188.1 L1098.8 211.9 L1041 211.9 L1041 261.2 L1114.1 261.2 L1114.1 285 L1013.8 285Z"/>
+</svg>
